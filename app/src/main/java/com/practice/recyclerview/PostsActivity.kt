@@ -1,6 +1,5 @@
 package com.practice.recyclerview
 
-
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -64,7 +63,6 @@ class PostsActivity : AppCompatActivity() {
         })
     }
 }
-
 
 
 

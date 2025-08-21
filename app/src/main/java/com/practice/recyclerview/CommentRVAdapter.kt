@@ -5,6 +5,8 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.practice.recyclerview.Comment
+import com.practice.recyclerview.R
 
 class CommentRvAdapter(private val comments: List<Comment>) :
     RecyclerView.Adapter<CommentRvAdapter.CommentViewHolder>() {
